@@ -1,7 +1,9 @@
 
 import 'package:flutter/material.dart';
+
 import 'catalog_page.dart';
 import 'home_page.dart';
+import 'profile_page.dart';
 
 class MainNavPage extends StatefulWidget {
   const MainNavPage({super.key});
@@ -16,8 +18,10 @@ class _MainNavPageState extends State<MainNavPage> {
   final List<Widget> _pages = const [
     HomePage(),
     CatalogPage(),
-    Center(child: Text('Kasir & Pesanan (Siap Dikembangkan)')),
-    Center(child: Text('Profil Toko @gabinsweetie.tgt')),
+    Center(
+      child: Text('Kasir & Pesanan (Siap Dikembangkan)'),
+    ),
+    ProfilePage(),
   ];
 
   @override
@@ -27,7 +31,9 @@ class _MainNavPageState extends State<MainNavPage> {
       bottomNavigationBar: NavigationBar(
         selectedIndex: _selectedIndex,
         backgroundColor: const Color(0xFFFFF4E6),
-        indicatorColor: const Color(0xFFE96A8D).withValues(alpha: 0.2),
+        indicatorColor: const Color(0xFFE96A8D).withValues(
+          alpha: 0.2,
+        ),
         onDestinationSelected: (index) {
           setState(() {
             _selectedIndex = index;
